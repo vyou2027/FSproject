@@ -1,20 +1,30 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## Getting Started
+## Running locally
 
-First, run the development server:
+For the Next.js development server (hot reload), run:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
+
+## Using VS Code Go Live
+
+Live Server only serves static HTML; it cannot compile a Next.js `app` folder directly. Build the static export first:
+
+```bash
+npm run live
+```
+
+Then click **Go Live**. The included workspace setting serves the generated `out/` folder, so the site opens in Live Server. Run `npm run live` again whenever you change the app.
+
+You can also build and serve that static export without the extension:
+
+```bash
+npm start
+```
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
