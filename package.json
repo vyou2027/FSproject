@@ -3,8 +3,8 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
+    "dev": "next dev --webpack",
+    "build": "next build --webpack",
     "live": "npm run build",
     "start": "npm run build && python3 -m http.server 3000 --directory out",
     "lint": "eslint"
